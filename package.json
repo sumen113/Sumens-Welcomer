@@ -1,6 +1,7 @@
 {
     "dependencies": {
-        "@slack/bolt": "^3.0.0",
+        "@slack/bolt": "^5.2.1",
+        "@vercel/slack-bolt": "^2.0.1",
         "dotenv": "^16.0.0"
     },
     "devDependencies": {
