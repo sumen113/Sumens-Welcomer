@@ -10,4 +10,6 @@ Well to make it, I took advantage of those hints and links in the guide, ending 
 Demo:
 https://hackclub.enterprise.slack.com/archives/C0CTNKSCRRB
 
+
+![](Screenshot.png)
 ![](Slack-Bot.jpg)
